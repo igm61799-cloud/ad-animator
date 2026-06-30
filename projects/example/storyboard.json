@@ -1,0 +1,49 @@
+{
+  "project": "brew_bright_launch",
+  "platform": "tiktok",
+  "aspect": "9:16",
+  "style": "claymation",
+  "fps": 30,
+  "product_image": "inputs/product.jpg",
+  "brand_kit": "../../brand-kits/example.brandkit.json",
+  "voice": { "provider": "elevenlabs", "voice_id": "" },
+  "music": { "prompt": "warm upbeat acoustic indie bed, light handclaps, cozy morning energy, no vocals" },
+  "shots": [
+    {
+      "id": "01",
+      "duration": 5,
+      "image_prompt": "claymation scene, handmade plasticine look, a tired person slumped over a desk at 3pm, the Brew Bright coffee bag sitting on the desk beside them, soft window light, fingerprints visible in the clay, 9:16 vertical",
+      "motion_prompt": "slow gentle push in toward the slumped character, subtle clay wobble, camera fixed, the coffee bag stays sharp and locked in frame",
+      "vo": "that three pm crash hits hard.",
+      "lock_product": true,
+      "negative_prompt": "live action, photoreal skin, text artifacts, distorted product label"
+    },
+    {
+      "id": "02",
+      "duration": 5,
+      "image_prompt": "claymation close up of the Brew Bright coffee bag glowing warmly on a kitchen counter, steam curling from a clay mug beside it, cozy clay kitchen, 9:16 vertical",
+      "motion_prompt": "steam rises and curls, warm light blooms, the coffee bag stays centered and locked, camera fixed",
+      "vo": "brew bright gives you steady energy, no jitters.",
+      "lock_product": true,
+      "negative_prompt": "distorted label, melting product, text artifacts"
+    },
+    {
+      "id": "03",
+      "duration": 5,
+      "image_prompt": "claymation scene, the same character now upright and smiling, walking out the door with a clay travel mug, bright cheerful clay city street, 9:16 vertical",
+      "motion_prompt": "character strides forward with a small bounce, clay stop-motion feel, camera follows gently then settles, fixed",
+      "vo": "real coffee taste, no afternoon crash.",
+      "lock_product": false,
+      "negative_prompt": "live action, distorted face"
+    },
+    {
+      "id": "04",
+      "duration": 5,
+      "image_prompt": "claymation hero shot of the Brew Bright coffee bag standing tall on a clay pedestal, soft confetti of tiny clay coffee beans floating around it, clean warm background in brand colors, 9:16 vertical",
+      "motion_prompt": "tiny clay beans float gently upward, soft zoom hold on the product, camera fixed, product locked sharp and centered",
+      "vo": "brew bright. tap the link and feel the difference.",
+      "lock_product": true,
+      "negative_prompt": "distorted label, text artifacts, melting"
+    }
+  ]
+}

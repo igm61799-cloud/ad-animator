@@ -1,0 +1,15 @@
+{
+  "brand": "Your Brand Name",
+  "one_liner": "What you sell, in one plain sentence.",
+  "landing_page": "https://yourbrand.com/the-product-page",
+  "product_image": "inputs/product.jpg",
+  "audience": "Who buys this and what they care about.",
+  "tone": ["warm", "confident", "playful"],
+  "do_say": ["the specific promise or benefit you want repeated"],
+  "dont_say": ["claims you cannot make", "competitor names", "anything off-limits"],
+  "colors": { "primary": "#000000", "accent": "#FFFFFF", "background": "#F5F1EA" },
+  "fonts": { "display": "Arial", "body": "Arial" },
+  "default_style": "claymation",
+  "default_platform": "tiktok",
+  "voice": { "provider": "elevenlabs", "voice_id": "", "note": "leave blank to use the .env default voice" }
+}

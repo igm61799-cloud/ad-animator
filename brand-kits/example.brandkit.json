@@ -1,0 +1,15 @@
+{
+  "brand": "Brew Bright",
+  "one_liner": "A mushroom coffee blend for steady energy without the afternoon crash.",
+  "landing_page": "https://example.com/brew-bright",
+  "product_image": "inputs/product.jpg",
+  "audience": "Busy 25-45 year olds who love coffee but hate jitters and the 3pm slump.",
+  "tone": ["warm", "upbeat", "honest"],
+  "do_say": ["steady energy", "no crash", "tastes like real coffee"],
+  "dont_say": ["cures", "medical claims", "guaranteed results"],
+  "colors": { "primary": "#3d6b57", "accent": "#b0673a", "background": "#f5f1ea" },
+  "fonts": { "display": "Arial", "body": "Arial" },
+  "default_style": "claymation",
+  "default_platform": "tiktok",
+  "voice": { "provider": "elevenlabs", "voice_id": "", "note": "uses .env default voice" }
+}

@@ -1,0 +1,24 @@
+{
+  "_comment": "Model routing. Swap any model id here without touching code. Cost numbers are rough USD estimates per call, used only for the dry-run budget preview.",
+  "image": {
+    "model_with_product": "fal-ai/nano-banana/edit",
+    "model_no_product": "fal-ai/flux/dev",
+    "size": "9:16",
+    "est_usd_per_image": 0.04
+  },
+  "video": {
+    "model": "fal-ai/kling-video/v2.1/standard/image-to-video",
+    "allowed_durations": [5, 10],
+    "est_usd_per_5s": 0.25,
+    "est_usd_per_10s": 0.5
+  },
+  "music": {
+    "model": "fal-ai/cassetteai/music-generator",
+    "est_usd_per_track": 0.1
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "model_id": "eleven_multilingual_v2",
+    "est_usd_per_1k_chars": 0.3
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_setup": "Rename this file to settings.json (inside ad-animator/.claude/) to let Claude Code run the render commands without asking permission each time. Optional but convenient.",
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/run.mjs:*)",
+      "Bash(node scripts/doctor.mjs)",
+      "Bash(npm run doctor)",
+      "Bash(npm run dry-run:*)",
+      "Bash(npm run render:*)",
+      "Read(./**)",
+      "Write(./projects/**)",
+      "WebFetch"
+    ]
+  }
+}

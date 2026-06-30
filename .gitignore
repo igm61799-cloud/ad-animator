@@ -1,0 +1,13 @@
+# never commit secrets
+.env
+
+# generated media (large + per-user)
+projects/**/render/
+projects/**/work/
+*.mp4
+*.webm
+*.mp3
+*.wav
+
+# keep the example product placeholder out of ignore if you want to ship one
+node_modules/

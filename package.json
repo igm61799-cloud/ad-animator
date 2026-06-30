@@ -1,0 +1,15 @@
+{
+  "name": "ad-animator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn a product photo + landing page into a finished, scroll-stopping animated ad. Bring your own API keys.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "doctor": "node scripts/doctor.mjs",
+    "dry-run": "node scripts/run.mjs --dry-run",
+    "render": "node scripts/run.mjs"
+  }
+}

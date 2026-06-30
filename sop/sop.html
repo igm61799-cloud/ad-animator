@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad Animator - SOP</title>
+<style>
+  :root{
+    --ink:#1d211f; --muted:#5b635e; --faint:#8a928c;
+    --green:#2f6b53; --green-d:#1f4a39; --accent:#b0673a;
+    --bg:#ffffff; --card:#f5f3ee; --line:#e2ded5;
+  }
+  *{box-sizing:border-box}
+  html{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);font-size:11.2pt;line-height:1.5}
+  body{margin:0}
+  h1,h2,h3{font-weight:700;line-height:1.15;color:var(--green-d)}
+  h1{font-size:30pt;margin:0 0 6pt}
+  h2{font-size:17pt;margin:0 0 10pt;padding-bottom:5pt;border-bottom:2px solid var(--green)}
+  h3{font-size:12.5pt;margin:16pt 0 4pt;color:var(--ink)}
+  p{margin:0 0 8pt}
+  a{color:var(--green);text-decoration:none}
+  code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-family:Consolas,Monaco,monospace;font-size:9.6pt}
+  pre{background:#1d211f;color:#e9efe9;border-radius:8px;padding:12pt 14pt;font-family:Consolas,Monaco,monospace;font-size:9.4pt;line-height:1.45;overflow:auto;margin:8pt 0}
+  pre .c{color:#8fb89f}
+  ul,ol{margin:0 0 8pt;padding-left:18pt}
+  li{margin:0 0 4pt}
+  .page{padding:46pt 50pt;page-break-after:always}
+  .page:last-child{page-break-after:auto}
+  .cover{background:linear-gradient(155deg,#234a3a,#2f6b53 55%,#3c7d61);color:#fff;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:60pt 50pt}
+  .cover h1{color:#fff;font-size:40pt}
+  .cover .tag{font-size:14pt;color:#d8e8df;max-width:75%;margin-top:6pt}
+  .cover .pill{display:inline-block;margin-top:26pt;font-size:9.5pt;letter-spacing:.12em;text-transform:uppercase;color:#bfe0cf;border:1px solid rgba(255,255,255,.4);border-radius:30px;padding:5pt 14pt;width:max-content}
+  .lead{font-size:12pt;color:var(--muted);margin-bottom:14pt}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14pt 16pt;margin:10pt 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10pt}
+  .step{display:flex;gap:10pt;margin:0 0 10pt}
+  .num{flex:0 0 auto;width:22pt;height:22pt;border-radius:50%;background:var(--green);color:#fff;font-weight:700;font-size:11pt;display:flex;align-items:center;justify-content:center}
+  .step>div:last-child{flex:1}
+  .note{border-left:4px solid var(--accent);background:#fbf3ec;padding:9pt 13pt;border-radius:0 8px 8px 0;margin:10pt 0;font-size:10.4pt}
+  .warn{border-left:4px solid #c0392b;background:#fbece9}
+  table{width:100%;border-collapse:collapse;margin:8pt 0;font-size:10pt}
+  th,td{text-align:left;padding:6pt 8pt;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--green-d);border-bottom:2px solid var(--green)}
+  .foot{color:var(--faint);font-size:8.5pt;margin-top:18pt;border-top:1px solid var(--line);padding-top:8pt}
+  .tags span{display:inline-block;background:#e7efe9;color:var(--green-d);border-radius:20px;padding:3pt 10pt;margin:0 4pt 5pt 0;font-size:9.5pt}
+  .kpi{font-size:9.5pt;color:var(--muted)}
+  b.g{color:var(--green-d)}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="cover">
+  <h1>Ad Animator</h1>
+  <div class="tag">Turn a product photo and a landing page into a finished, scroll-stopping animated ad. Your machine, your API keys, about three minutes.</div>
+  <div class="pill">Standard Operating Procedure</div>
+  <div style="margin-top:auto;color:#cfe3d7;font-size:9.5pt">Run it yourself. Nothing routes through anyone else.</div>
+</section>
+
+<!-- WHAT IT IS -->
+<section class="page">
+  <h2>What this is</h2>
+  <p class="lead">Ad Animator is an agent that builds animated video ads for ecommerce brands and agencies. You give it a product photo and a page. It does the rest.</p>
+  <table>
+    <tr><th>Step</th><th>What happens</th></tr>
+    <tr><td><b class="g">Reads</b></td><td>Looks at your product photo and your landing page to understand the business, the promise, and the audience.</td></tr>
+    <tr><td><b class="g">Writes</b></td><td>Writes the full ad script, hook to payoff, tuned to the platform it will run on.</td></tr>
+    <tr><td><b class="g">Styles</b></td><td>Picks the animation style that fits, or runs the one you hand it: claymation, pixar 3D, anime, paper cutout, lego, wes anderson, and more.</td></tr>
+    <tr><td><b class="g">Storyboards</b></td><td>Builds a shot by shot plan and renders every keyframe in that style with your product locked in.</td></tr>
+    <tr><td><b class="g">Animates</b></td><td>Turns each keyframe into a clean video clip.</td></tr>
+    <tr><td><b class="g">Scores</b></td><td>Generates the voiceover, adds matched music, and burns in the captions.</td></tr>
+    <tr><td><b class="g">Delivers</b></td><td>Stitches one finished ad, ready for Meta, TikTok, Reels, and Shorts.</td></tr>
+  </table>
+  <div class="note"><b>Who runs it.</b> You do, on your own computer. Each person uses their own API keys and pays their own usage. You never need anyone else's permission or account.</div>
+
+  <h3>The one idea to remember</h3>
+  <div class="grid">
+    <div class="card"><b class="g">The agent is the brain.</b><br>It reads, writes the script, picks the style, and storyboards. This part is Claude, so it needs no extra key.</div>
+    <div class="card"><b class="g">Your keys power the visuals.</b><br>Two API keys generate the images, video, voice, and music. ffmpeg stitches the final video on your machine.</div>
+  </div>
+</section>
+
+<!-- PREREQS + SETUP -->
+<section class="page">
+  <h2>One time setup</h2>
+  <p class="lead">About five minutes. You do this once per computer.</p>
+
+  <h3>1. Install three free tools</h3>
+  <table>
+    <tr><th>Tool</th><th>Why</th><th>Where</th></tr>
+    <tr><td>Node 20+</td><td>Runs the pipeline</td><td>nodejs.org</td></tr>
+    <tr><td>ffmpeg (full build)</td><td>Stitches the video</td><td>ffmpeg.org/download.html</td></tr>
+    <tr><td>Claude Code</td><td>Runs the agent</td><td>The Claude Code CLI</td></tr>
+  </table>
+  <div class="note">On Windows, after installing ffmpeg make sure its <code>bin</code> folder is on your PATH. Test in a terminal: <code>ffmpeg -version</code>.</div>
+
+  <h3>2. Get your two API keys</h3>
+  <div class="step"><div class="num">A</div><div><b>fal.ai</b> for images, video, and music. Sign in at <b>fal.ai</b>, open Dashboard, Keys, create a key. This is where your render spend happens, top it up with credit.</div></div>
+  <div class="step"><div class="num">B</div><div><b>ElevenLabs</b> for the voiceover. Sign in at <b>elevenlabs.io</b>, open your Profile, API Keys, copy the key.</div></div>
+
+  <h3>3. Drop your keys into the kit</h3>
+  <p>In the <code>ad-animator</code> folder, copy <code>.env.example</code> to a new file named <code>.env</code> and paste your keys:</p>
+  <pre><span class="c"># ad-animator/.env</span>
+FAL_KEY=your_fal_key_here
+ELEVENLABS_API_KEY=your_elevenlabs_key_here
+ELEVENLABS_VOICE_ID=21m00Tcm4TlvDq8ikWAM   <span class="c"># optional, this is a good default</span>
+MAX_CLIPS=12                               <span class="c"># safety cap on clips per render</span></pre>
+  <div class="note warn"><b>Never share your <code>.env</code> or paste keys into chat.</b> The kit keeps <code>.env</code> out of git automatically. Your keys stay on your machine.</div>
+
+  <h3>4. Optional: skip the permission prompts</h3>
+  <p>Rename <code>.claude/settings.example.json</code> to <code>.claude/settings.json</code> so Claude Code can run the render commands without asking each time.</p>
+
+  <h3>5. Check everything</h3>
+  <pre>cd ad-animator
+npm run doctor</pre>
+  <p>Green checks across the board means you are ready. Red lines tell you exactly what to fix.</p>
+</section>
+
+<!-- MAKING AN AD -->
+<section class="page">
+  <h2>Make your first ad</h2>
+  <p class="lead">Open the <code>ad-animator</code> folder in Claude Code and just ask. Put your product photo somewhere in the folder first.</p>
+
+  <div class="card" style="font-style:italic">
+    Make a TikTok ad for this product.<br>
+    Photo: inputs/product.jpg<br>
+    Page: https://yourbrand.com/product<br>
+    Style: claymation
+  </div>
+
+  <h3>What the agent does next</h3>
+  <ol>
+    <li><b>Reads</b> your photo and fetches your page.</li>
+    <li><b>Writes the script and a shot by shot table</b> and shows it to you, with an estimated cost. Nothing has been spent yet.</li>
+    <li>You reply <b>go</b> (or ask for changes first).</li>
+    <li>It <b>renders</b>: keyframes, clips, voiceover, music, captions, final stitch.</li>
+    <li>You get <code>projects/&lt;name&gt;/render/&lt;name&gt;_final.mp4</code>.</li>
+  </ol>
+
+  <div class="note"><b>You always approve before spending.</b> The agent plans first and shows the cost. A typical 20 second, four shot ad runs a little over one US dollar in provider usage. Your numbers depend on the models you choose.</div>
+
+  <h3>Prefer the command line?</h3>
+  <pre>npm run doctor                                          <span class="c"># check setup</span>
+node scripts/run.mjs --dry-run projects/example/storyboard.json   <span class="c"># plan + cost, no spend</span>
+node scripts/run.mjs projects/example/storyboard.json             <span class="c"># full render</span></pre>
+
+  <h3>Fixing a single shot</h3>
+  <p>Re-running reuses everything already rendered, so it is cheap. To redo just one shot, delete its two files in <code>render/</code> (<code>frame_NN.png</code> and <code>clip_NN.mp4</code>) and run again. Only that shot regenerates.</p>
+</section>
+
+<!-- BRAND KITS + STYLES -->
+<section class="page">
+  <h2>Brand kits and styles</h2>
+
+  <h3>Brand kits keep ads on brand</h3>
+  <p>A brand kit is a small file with your promise, tone, colors, and the things you may and may not say. Copy <code>brand-kits/_TEMPLATE.brandkit.json</code>, fill it in once, and point the agent at it. It will reuse your voice and rules on every ad.</p>
+  <div class="card kpi">
+    <b>do_say</b> the benefits you want repeated &nbsp;&middot;&nbsp; <b>dont_say</b> claims you cannot make, competitor names &nbsp;&middot;&nbsp; <b>colors</b> and <b>tone</b> guide the look and the script.
+  </div>
+
+  <h3>Styles you can ask for</h3>
+  <div class="tags">
+    <span>claymation</span><span>pixar 3D</span><span>anime</span><span>paper cutout</span><span>lego</span>
+    <span>wes anderson</span><span>2D flat</span><span>stop motion</span><span>watercolor</span><span>retro print</span>
+  </div>
+  <p>Name any style and the agent runs it. Name none and it picks the one that fits your product, and tells you why.</p>
+
+  <h3>Storyboard anatomy (for power users)</h3>
+  <p>Each ad is one <code>projects/&lt;name&gt;/storyboard.json</code>. You can edit it by hand and re-render. Key fields per shot:</p>
+  <table>
+    <tr><th>Field</th><th>What it controls</th></tr>
+    <tr><td><code>duration</code></td><td>5 or 10 seconds (the only clip lengths).</td></tr>
+    <tr><td><code>image_prompt</code></td><td>The keyframe: style words, scene, product, aspect.</td></tr>
+    <tr><td><code>motion_prompt</code></td><td>How it animates: camera move, what moves, keep product locked.</td></tr>
+    <tr><td><code>vo</code></td><td>The spoken line. Keep it under about 2.5 words per second of the clip.</td></tr>
+    <tr><td><code>lock_product</code></td><td><code>true</code> feeds your real product photo as a reference so the label stays correct.</td></tr>
+  </table>
+</section>
+
+<!-- COST, TROUBLESHOOTING, RULES -->
+<section class="page">
+  <h2>Cost, fixes, and the rules</h2>
+
+  <h3>Keeping spend under control</h3>
+  <ul>
+    <li><b>Dry run first.</b> <code>--dry-run</code> prints a cost estimate and spends nothing.</li>
+    <li><b>Cap clips.</b> <code>MAX_CLIPS</code> in <code>.env</code> stops a runaway storyboard.</li>
+    <li><b>Swap models.</b> <code>config/providers.json</code> picks the model for each step. Choose cheaper or faster ones without touching code.</li>
+    <li><b>Re-runs are cheap.</b> Finished media is reused, you only pay for what you regenerate.</li>
+  </ul>
+
+  <h3>When something breaks</h3>
+  <table>
+    <tr><th>Symptom</th><th>Fix</th></tr>
+    <tr><td>doctor shows a red line</td><td>Do exactly what it says. Usually a missing install or an empty key.</td></tr>
+    <tr><td>fal or ElevenLabs error</td><td>Almost always an empty key or no credit on that account. Top up and retry.</td></tr>
+    <tr><td>ffmpeg not found</td><td>Install the full ffmpeg build and add its <code>bin</code> to PATH, then reopen the terminal.</td></tr>
+    <tr><td>One shot looks off</td><td>Delete its <code>frame_NN.png</code> and <code>clip_NN.mp4</code> in <code>render/</code> and re-run.</td></tr>
+    <tr><td>Voiceover runs past the clip</td><td>Trim that shot's <code>vo</code> line or bump its <code>duration</code> to 10.</td></tr>
+  </table>
+
+  <h3>The rules the agent follows</h3>
+  <ul>
+    <li>No invented product claims. Benefits come only from your page and brand kit. No medical or guaranteed-results language.</li>
+    <li>The real product stays locked in across every shot, the label is never redesigned.</li>
+    <li>It always plans and shows a cost before it renders. You approve the spend.</li>
+    <li>Your keys are never printed, logged, or committed.</li>
+  </ul>
+
+  <div class="note"><b>That is the whole loop.</b> Photo plus page, approve the plan, get a finished ad. Send this guide to anyone, they set up their own keys once and they are running on their own machine in minutes.</div>
+
+  <div class="foot">Ad Animator SOP &middot; run on your own device &middot; bring your own fal.ai and ElevenLabs keys &middot; finished ads for Meta, TikTok, Reels, and Shorts.</div>
+</section>
+
+</body>
+</html>
